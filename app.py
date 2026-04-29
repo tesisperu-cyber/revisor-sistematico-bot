@@ -56,11 +56,11 @@ with st.sidebar:
     st.markdown("---")
     st.header("⚙️ Configuración")
 
-    groq_api_key = st.text_input(
-        "🔑 Groq API Key",
-        type="password",
-        placeholder="gsk_...",
-        help="Obtén tu clave gratis en https://console.groq.com/keys"
+    #groq_api_key = st.text_input(
+       # "🔑 Groq API Key",
+       # type="password",
+       # placeholder="gsk_...",
+        #help="Obtén tu clave gratis en https://console.groq.com/keys"
     )
 
     st.markdown("---")
